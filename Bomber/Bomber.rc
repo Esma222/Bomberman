@@ -1,0 +1,42 @@
+//-----------------------------------------------------------------
+// Bomber Resources
+// RC Source - Bomber.rc
+//-----------------------------------------------------------------
+
+//-----------------------------------------------------------------
+// Include Files
+//-----------------------------------------------------------------
+#include "Resource.h"
+
+//-----------------------------------------------------------------
+// Icons
+//-----------------------------------------------------------------
+IDI_ICON      ICON         "icon.ico"
+
+//-----------------------------------------------------------------
+// Bitmaps
+//-----------------------------------------------------------------
+IDB_MAP_WALL    BITMAP       "Map_Walls.bmp"
+IDB_MAP_FLOOR   BITMAP       "Map_Floor.bmp"
+
+
+IDB_WALL         BITMAP       "obstacle.bmp"
+IDB_LAVA         BITMAP       "lava.bmp"
+IDB_2BY2         BITMAP       "obsitcle_2x2.bmp"
+IDB_FALSE_WALL   BITMAP       "false_wall.bmp"
+IDB_RL_WALL      BITMAP       "RightLeftWall.bmp"
+
+IDB_PLAYER       BITMAP       "Player.bmp"
+IDB_ENEMY        BITMAP       "Enemy.bmp"
+IDB_BOMB         BITMAP       "bomb_new.bmp"
+IDB_COIN         BITMAP       "coin.bmp"
+IDB_SPEED        BITMAP       "speed.bmp"
+IDB_VISIBLE      BITMAP       "visible.bmp"
+IDB_MENU_BKGRNG  BITMAP       "menu_background.bmp"
+IDB_ENEMY_CHASE  BITMAP       "EnemyBlue.bmp"
+IDB_ENEMY_PATH   BITMAP       "EnemyRed.bmp"
+
+// WAV Sounds
+//-------------------------------------------
+ID_SOUND_EXPLOSION WAVE       "LgExplode.wav"
+ID_SOUND_AIDIED WAVE          "SmExplode.wav"
